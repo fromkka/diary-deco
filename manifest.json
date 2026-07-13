@@ -1,0 +1,14 @@
+{
+    "display_name": "나만의 서재 · 다꾸",
+    "loading_order": 90,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "SillyTavern diary-deco",
+    "version": "1.0.1",
+    "homePage": "https://github.com/SillyTavern/SillyTavern",
+    "hooks": {
+        "activate": "init"
+    }
+}
